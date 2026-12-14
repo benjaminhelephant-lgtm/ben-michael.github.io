@@ -6,6 +6,7 @@ body {
   background-color: CornflowerBlue;
   color: black;
   font-family: Rant;
+  padding: 0 15px;
 }
 #text {
   background-color: Bisque;
