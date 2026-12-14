@@ -1,5 +1,16 @@
 #text {
-  background-color: cornsilk;
+  background-color: Cornsilk;
   padding: 0 20px;
-  border-radius: 50px;
+  border-radius: 10px;
+  box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.20);
+  margin: 0 auto;
+  max-width: 600px;
+}
+body {
+  background-color: CornflowerBlue;
+  color: black;
+  font-family: Verdana;
+}
+blockquote {
+  border-left: 3px solid Chartreuse;
 }
