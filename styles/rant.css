@@ -1,3 +1,12 @@
+@font-face {
+  font-family: "Rant"
+  url("/fonts/lato.ttf");
+}
+body {
+  background-color: CornflowerBlue;
+  color: black;
+  font-family: Rant;
+}
 #text {
   background-color: Bisque;
   padding: 10px 40px;
@@ -5,11 +14,6 @@
   box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.20);
   margin: 0 auto;
   max-width: 600px;
-}
-body {
-  background-color: CornflowerBlue;
-  color: black;
-  font-family: Verdana;
 }
 blockquote {
   border-left: 5px solid FireBrick;
