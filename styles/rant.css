@@ -12,5 +12,7 @@ body {
   font-family: Verdana;
 }
 blockquote {
-  border-left: 3px solid Chartreuse;
+  border-left: 5px solid DarkBlue;
+  padding: 0 10px;
+  border-radius: px;
 }
