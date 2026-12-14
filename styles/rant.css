@@ -1,6 +1,6 @@
 @font-face {
-  font-family: "Rant"
-  url("/fonts/lato.ttf");
+  font-family: "Rant";
+  src: url("/fonts/lato.ttf");
 }
 body {
   background-color: CornflowerBlue;
