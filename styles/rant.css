@@ -12,7 +12,10 @@ body {
   font-family: Verdana;
 }
 blockquote {
-  border-left: 5px solid DarkBlue;
+  border-left: 5px solid FireBrick;
   padding: 0 10px;
-  border-radius: px;
+  border-radius: 3px;
+}
+hr {
+  padding: 5px 0;
 }
