@@ -2,6 +2,12 @@
   font-family: "Rant";
   src: url("/fonts/lato.ttf");
 }
+ @font-face {
+        font-family: 'tokipona';
+      src: url('/fonts/sitelen-pona.ttf');
+      font-weight: normal;
+      font-style: normal;
+      }
 body {
   background-color: CornflowerBlue;
   color: DarkSlateGray;
