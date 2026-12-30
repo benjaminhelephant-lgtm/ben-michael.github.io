@@ -4,6 +4,10 @@
       font-weight: normal;
       font-style: normal;
       }
+   @font-face {
+     font-family: "Rant";
+     src: url("/fonts/lato.ttf");
+   }
       body {
         background: linear-gradient(lightpink, turquoise);
         min-height: 100vh;
