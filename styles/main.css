@@ -1,1 +1,49 @@
-
+   @font-face {
+        font-family: 'tokipona';
+      src: url('/fonts/sitelen-pona.ttf');
+      font-weight: normal;
+      font-style: normal;
+      }
+      body {
+        background: linear-gradient(lightpink, turquoise);
+        min-height: 100vh;
+        color: black;
+        margin: 0 auto;
+        padding: 10px;
+        max-width: 700px;
+      }
+      h1 {
+         text-align: center;
+         font-family: Georgia, serif;
+         color: Red;
+      }
+      a {
+        color: indigo;
+      }
+      a:hover {
+        color: red;
+      }
+      .facts {
+        background-color: mistyrose;
+        border: 2px solid darkblue;
+        padding: 10px 10px;
+        border-radius: 5px;
+      }
+      .tp {
+        font-family: 'tokipona';
+        font-size: 2em;
+        font-rendering: optimiseLegibility;
+        letter-spacing: normal;
+      }
+      #comments {
+        background-color: MidnightBlue;
+        border-radius: 5px;
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 10 px;
+      }
+      .giscus {
+        margin: 0 auto;
+        max-width: 600px;
+        padding: 40px 0;
+      }
