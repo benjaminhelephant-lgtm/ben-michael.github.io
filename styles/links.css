@@ -1,0 +1,34 @@
+@font-face {
+  font-family: "main";
+  src: url("/fonts/lato.ttf");
+}
+ @font-face {
+        font-family: 'tokipona';
+      src: url('/fonts/sitelen-pona.ttf');
+      font-weight: normal;
+      font-style: normal;
+      }
+body {
+  background-color: DarkOrange;
+  color: DarkSlateGray;
+  font-family: main;
+  padding: 0 15px;
+}
+#text {
+  background-color: Bisque;
+  padding: 10px 40px;
+  border-radius: 10px;
+  box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.20);
+  margin: 0 auto;
+  max-width: 600px;
+  line-height: 2;
+}
+blockquote {
+  border-left: 5px solid FireBrick;
+  padding: 0 10px;
+  border-radius: 3px;
+}
+hr {
+  margin-top: 10px;
+  margin-bottom:10px;
+}
